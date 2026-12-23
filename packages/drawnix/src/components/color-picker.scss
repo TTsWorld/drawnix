@@ -30,8 +30,8 @@
     border: none;
     .no-color-icon {
       display: block;
-      width: var(-default-button-size);
-      height: var(-default-button-size);
+      width: var(--default-button-size);
+      height: var(--default-button-size);
       color: rgba($oc-black, 0.4);
     }
   }
